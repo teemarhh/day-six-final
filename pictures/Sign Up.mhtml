@@ -1,0 +1,111 @@
+From: <Saved by Blink>
+Snapshot-Content-Location: http://127.0.0.1:5500/sing%20up/sign-up.html
+Subject: Sign Up
+Date: Tue, 12 Aug 2025 20:40:06 +0100
+MIME-Version: 1.0
+Content-Type: multipart/related;
+	type="text/html";
+	boundary="----MultipartBoundary--7EjKB94JFfoHmWAvb7qB1W31SwTFpdiyJrU1HpilKt----"
+
+
+------MultipartBoundary--7EjKB94JFfoHmWAvb7qB1W31SwTFpdiyJrU1HpilKt----
+Content-Type: text/html
+Content-ID: <frame-31905CE94B4AF582DEF8BFC1D9DF7C61@mhtml.blink>
+Content-Transfer-Encoding: quoted-printable
+Content-Location: http://127.0.0.1:5500/sing%20up/sign-up.html
+
+<!DOCTYPE html><html lang=3D"en"><head><meta http-equiv=3D"Content-Type" co=
+ntent=3D"text/html; charset=3DUTF-8">
+   =20
+    <meta name=3D"viewport" content=3D"width=3Ddevice-width, initial-scale=
+=3D1.0">
+    <title>Sign Up</title>
+    <link rel=3D"stylesheet" href=3D"http://127.0.0.1:5500/sing%20up/style4=
+.css">
+</head>
+<body>
+    <main>
+        <form>
+
+            <h2>Sign Up</h2>
+
+            <label for=3D"">Email</label>
+            <div class=3D"row">
+                <input type=3D"email">
+            </div>
+
+            <label for=3D"">password</label>
+            <div class=3D"row">
+                <input type=3D"password">
+            </div>
+            <div class=3D"btn">
+                 <button>SIGN UP</button>
+            </div>
+
+            <div class=3D"line"></div>
+            <div class=3D"add-on">
+                <span>OR</span>
+            </div>
+
+            <div class=3D"img">
+                <span>
+                <img src=3D"http://127.0.0.1:5500/sing%20up/email.jpg" alt=
+=3D"" height=3D"30" width=3D"30">
+                <img src=3D"http://127.0.0.1:5500/sing%20up/facebook.jpg" a=
+lt=3D"" height=3D"30" width=3D"30">
+                <img src=3D"http://127.0.0.1:5500/sing%20up/linkden.jpg" al=
+t=3D"" height=3D"30" width=3D"30">
+                </span>
+            </div>
+
+            <div class=3D"footer">
+                <span>Already a User?</span><a href=3D"http://127.0.0.1:550=
+0/sing%20up/sign-up.html">Login</a>
+            </div>
+        </form>
+    </main>
+   =20
+<!-- Code injected by live-server -->
+
+
+</body></html>
+------MultipartBoundary--7EjKB94JFfoHmWAvb7qB1W31SwTFpdiyJrU1HpilKt----
+Content-Type: text/css
+Content-Transfer-Encoding: quoted-printable
+Content-Location: http://127.0.0.1:5500/sing%20up/style4.css
+
+@charset "utf-8";
+
+* { margin: 0px; font-family: sans-serif; }
+
+body { background-color: rgb(96, 19, 77); }
+
+main { display: flex; flex-direction: column; align-items: center; justify-=
+content: center; height: 100vh; }
+
+form { background-color: rgb(255, 255, 255); padding: 100px 50px; box-shado=
+w: rgb(60, 21, 21) 0px 0.5rem 1rem; }
+
+.row, h2 { margin-bottom: 10px; }
+
+.row input { font-size: 20px; padding: 10px; outline: none; border: 1px sol=
+id rgb(207, 206, 206); border-radius: 20px; }
+
+.btn { margin: 10px 0px; }
+
+.btn button { background-color: rgb(231, 65, 65); color: rgb(255, 255, 255)=
+; border: none; padding: 10px; font-size: 20px; border-radius: 20px; width:=
+ 100%; }
+
+.add-on { text-align: center; margin: 10px; }
+
+.add-on span { border: 1px solid rgb(207, 206, 206); padding: 5px; border-r=
+adius: 10px; position: relative; top: -20px; background-color: rgb(255, 255=
+, 255); }
+
+.line { border: 0.5px solid rgb(228, 227, 227); margin-top: 30px; }
+
+.img { text-align: center; border-radius: 40px; margin-bottom: 10px; }
+
+.footer { text-align: center; }
+------MultipartBoundary--7EjKB94JFfoHmWAvb7qB1W31SwTFpdiyJrU1HpilKt------
